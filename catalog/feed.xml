@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:47:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:34:41 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-11-28T23:47:41Z</guid>
-      <pubDate>Sat, 28 Nov 2026 23:47:41 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-11-29T07:47:49Z</guid>
+      <pubDate>Sun, 29 Nov 2026 07:47:49 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -51,22 +51,22 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-11-29T01:09:31Z</guid>
-      <pubDate>Sun, 29 Nov 2026 01:09:31 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-11-29T10:04:18Z</guid>
+      <pubDate>Sun, 29 Nov 2026 10:04:18 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month,</description>
     </item>
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-11-28T17:02:58Z</guid>
-      <pubDate>Sat, 28 Nov 2026 17:02:58 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-11-29T15:10:22Z</guid>
+      <pubDate>Sun, 29 Nov 2026 15:10:22 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-11-29T06:30:14Z</guid>
-      <pubDate>Sun, 29 Nov 2026 06:30:14 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-11-29T14:55:19Z</guid>
+      <pubDate>Sun, 29 Nov 2026 14:55:19 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;icon.svg&quot; alt=&quot;Our Free Model — DeepSeek Harness 免费模型插件&quot; width=&quot;120&quot; dsh our free model 简体中文 English &lt;img alt=&quot;许可证&q</description>
     </item>
     <item>
@@ -86,8 +86,8 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-11-28T16:53:16Z</guid>
-      <pubDate>Sat, 28 Nov 2026 16:53:16 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-11-29T12:50:36Z</guid>
+      <pubDate>Sun, 29 Nov 2026 12:50:36 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-11-29T04:31:24Z</guid>
-      <pubDate>Sun, 29 Nov 2026 04:31:24 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-11-29T14:14:28Z</guid>
+      <pubDate>Sun, 29 Nov 2026 14:14:28 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -142,8 +142,8 @@
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-11-29T04:49:14Z</guid>
-      <pubDate>Sun, 29 Nov 2026 04:49:14 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-11-29T15:18:37Z</guid>
+      <pubDate>Sun, 29 Nov 2026 15:18:37 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
     </item>
     <item>
@@ -156,8 +156,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-11-28T20:16:19Z</guid>
-      <pubDate>Sat, 28 Nov 2026 20:16:19 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-11-29T15:23:04Z</guid>
+      <pubDate>Sun, 29 Nov 2026 15:23:04 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory: persistent memory for AI coding agents&quot; width=&quot;720&quot; / &lt;/p &lt;p align=&quot;center&quo</description>
     </item>
     <item>
@@ -198,8 +198,8 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-11-29T07:31:20Z</guid>
-      <pubDate>Sun, 29 Nov 2026 07:31:20 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-11-29T12:32:26Z</guid>
+      <pubDate>Sun, 29 Nov 2026 12:32:26 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
