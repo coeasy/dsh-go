@@ -175,7 +175,7 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | 19 | [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 454 | JavaScript | 2026-11-29 | AI-HUB for DeepSeek Harness: iOS/Android c… |
 | 20 | [dsh-workflow-lite](https://github.com/xiaoso456/dsh-workflow-lite) | 311 | TypeScript | 2026-11-29 | DeepSeek Harness 的软工作流插件：在画布上设计流程，编译成计划提示词… |
 
-更新时间：2026-11-29
+更新时间：2026-11-30
 <!-- HOT-PLUGINS:END -->
 
 ## 同步与部署

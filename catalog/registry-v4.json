@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-29T20:44:01.760Z",
+  "generated_at": "2026-11-30T00:28:49.966Z",
   "revision": "2956fa6330a97cf50ea0c211f6ae803737db271bb59a9f64789d76c8d2944db8",
   "packages": [
     {
@@ -185,10 +185,10 @@
     "source": "dsh-go-sync-v4",
     "package_count": 2,
     "release_count": 2,
-    "discovery_count": 32562,
+    "discovery_count": 32563,
     "explicit_source_count": 1,
-    "candidate_count": 32563,
-    "quarantined_count": 32249,
+    "candidate_count": 32564,
+    "quarantined_count": 32250,
     "rejected_count": 312
   }
 }
