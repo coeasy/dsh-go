@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:52:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:01:37 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-04T01:25:41Z</guid>
-      <pubDate>Fri, 04 Dec 2026 01:25:41 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-04T14:53:33Z</guid>
+      <pubDate>Fri, 04 Dec 2026 14:53:33 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-04T14:49:31Z</guid>
-      <pubDate>Fri, 04 Dec 2026 14:49:31 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-04T20:56:55Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:56:55 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · B</description>
     </item>
     <item>
@@ -51,8 +51,8 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-04T05:51:52Z</guid>
-      <pubDate>Fri, 04 Dec 2026 05:51:52 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-04T18:04:58Z</guid>
+      <pubDate>Fri, 04 Dec 2026 18:04:58 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month,</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-04T14:45:56Z</guid>
-      <pubDate>Fri, 04 Dec 2026 14:45:56 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-04T20:32:22Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:32:22 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -114,15 +114,15 @@
     <item>
       <title>🆕 WeKnora</title>
       <link>https://github.com/Tencent/WeKnora</link>
-      <guid isPermaLink="false">Tencent/WeKnora@2026-12-04T13:13:22Z</guid>
-      <pubDate>Fri, 04 Dec 2026 13:13:22 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WeKnora@2026-12-04T19:21:57Z</guid>
+      <pubDate>Fri, 04 Dec 2026 19:21:57 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://weknora.weixin.qq.com&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./docs/images/readme/hero en dark</description>
     </item>
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-04T14:37:54Z</guid>
-      <pubDate>Fri, 04 Dec 2026 14:37:54 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-04T20:56:55Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:56:55 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
     </item>
     <item>
@@ -191,15 +191,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-03T22:52:18Z</guid>
-      <pubDate>Thu, 03 Dec 2026 22:52:18 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-04T19:47:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 19:47:01 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-04T14:48:31Z</guid>
-      <pubDate>Fri, 04 Dec 2026 14:48:31 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-04T15:30:27Z</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:27 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
