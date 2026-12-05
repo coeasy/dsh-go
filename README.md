@@ -156,7 +156,7 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 |---|------|---------|------|----------|------|
 | 1 | [modlens](https://github.com/liustack/modlens) | 5.1k | TypeScript | 2026-11-25 | The first vision plugin for DeepSeek Harne… |
 | 2 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5.4k | TypeScript | 2026-12-04 | 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/G… |
-| 3 | [deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) | 979 | JavaScript | 2026-12-04 | Open-source Windows desktop client and GUI… |
+| 3 | [deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) | 979 | JavaScript | 2026-12-05 | Open-source Windows desktop client and GUI… |
 | 4 | [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) | 570 | TypeScript | 2026-12-04 | 让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Des… |
 | 5 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 1.9k | JavaScript | 2026-12-04 | 为DeepSeek Harness提供的免费网络搜索服务商：即使没有API密钥也可使… |
 | 6 | [dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) | 314 | TypeScript | 2026-12-04 | Connect locally signed-in Trae models to D… |
@@ -175,7 +175,7 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | 19 | [dsh-world](https://github.com/chenkezhen480/dsh-world) | 590 | TypeScript | 2026-12-04 | 给鲸鲸一个完整的世界(自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，微信QQ… |
 | 20 | [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 794 | JavaScript | 2026-12-04 | Cost tracking for DeepSeek Harness: sessio… |
 
-更新时间：2026-12-04
+更新时间：2026-12-05
 <!-- HOT-PLUGINS:END -->
 
 ## 同步与部署
