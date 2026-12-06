@@ -175,7 +175,7 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | 19 | [dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) | 344 | JavaScript | 2026-12-05 | DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一… |
 | 20 | [dsh-mobile-apk](https://github.com/kelai141/dsh-mobile-apk) | 1.2k | Kotlin | 2026-12-05 | dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（… |
 
-更新时间：2026-12-05
+更新时间：2026-12-06
 <!-- HOT-PLUGINS:END -->
 
 ## 同步与部署
