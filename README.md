@@ -175,7 +175,7 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | 19 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 1.2k | TypeScript | 2026-12-07 | Composable, view-based context for DeepSee… |
 | 20 | [dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) | 423 | JavaScript | 2026-12-07 | DSH Archive Manager — 在 DeepSeek Harness 中… |
 
-更新时间：2026-12-07
+更新时间：2026-12-08
 <!-- HOT-PLUGINS:END -->
 
 ## 同步与部署

@@ -5,7 +5,7 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:35:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:06:40 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
@@ -105,18 +105,18 @@
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
+      <title>🆕 dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-08T00:03:18Z</guid>
+      <pubDate>Tue, 08 Dec 2026 00:03:18 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
+    </item>
+    <item>
       <title>🆕 nuwa-skill</title>
       <link>https://github.com/alchaincyf/nuwa-skill</link>
       <guid isPermaLink="false">alchaincyf/nuwa-skill@2026-12-05T08:59:30Z</guid>
       <pubDate>Sat, 05 Dec 2026 08:59:30 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; 女娲.skill &lt;p align=&quot;center&quot; &lt;img src=&quot;assets/hero.gif&quot; alt=&quot;女娲.skill 宣传动画&quot; / &lt;br/ &lt;sub 动画由 huashu motion 制作，女娲形象与每一种画风都由代码绘制&l</description>
-    </item>
-    <item>
-      <title>🆕 dsh-Go</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-07T08:29:17Z</guid>
-      <pubDate>Mon, 07 Dec 2026 08:29:17 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
     </item>
     <item>
       <title>🆕 WeKnora</title>
@@ -203,18 +203,18 @@
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
-      <title>🔄 dsh-purge</title>
-      <link>https://github.com/HunYiSage/dsh-purge</link>
-      <guid isPermaLink="false">HunYiSage/dsh-purge@2026-11-07T08:35:05Z</guid>
-      <pubDate>Sat, 07 Nov 2026 08:35:05 GMT</pubDate>
-      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/banner.svg&quot; alt=&quot;dsh purge&quot; width=&quot;720&quot; &lt;/p &lt;h1 align=&quot;center&quot; ⚔️ DeepSeek Harness cybersecurity red team</description>
-    </item>
-    <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/dataelement/dsh-desktop</link>
       <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-07T07:01:08Z</guid>
       <pubDate>Mon, 07 Dec 2026 07:01:08 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;docs/images/readme logo black rounded.svg&quot; width=&quot;64&quot; alt=&quot;DSH Desktop Logo&quot; valign=&quot;middle&quot; / DSH Desktop &lt;/h1 </description>
+    </item>
+    <item>
+      <title>🆕 openmotion</title>
+      <link>https://github.com/nexu-io/openmotion</link>
+      <guid isPermaLink="false">nexu-io/openmotion@2026-12-07T08:29:47Z</guid>
+      <pubDate>Mon, 07 Dec 2026 08:29:47 GMT</pubDate>
+      <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
   </channel>
 </rss>
