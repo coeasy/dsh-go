@@ -155,27 +155,27 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | # | 插件 | ★ Stars | 语言 | 最近更新 | 简介 |
 |---|------|---------|------|----------|------|
 | 1 | [modlens](https://github.com/liustack/modlens) | 5.2k | TypeScript | 2026-12-08 | The first vision plugin for DeepSeek Harne… |
-| 2 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5.5k | TypeScript | 2026-12-09 | 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/G… |
-| 3 | [dsh-remote](https://github.com/flymysql/dsh-remote) | 417 | JavaScript | 2026-12-09 | SSH remote workspaces for DeepSeek Harness… |
-| 4 | [dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 1.9k | JavaScript | 2026-12-09 | 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更… |
-| 5 | [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) | 302 | JavaScript | 2026-12-09 | 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计… |
-| 6 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 1.2k | TypeScript | 2026-12-09 | Composable, view-based context for DeepSee… |
-| 7 | [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 815 | TypeScript | 2026-12-09 | Claude Code Desktop theme for DeepSeek Har… |
-| 8 | [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 316 | TypeScript | 2026-12-09 | Google Antigravity (agy CLI) models for De… |
-| 9 | [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 862 | JavaScript | 2026-12-09 | AI-HUB for DeepSeek Harness: iOS/Android c… |
-| 10 | [dsh-prompt-rewriter](https://github.com/huaguoxingkong/dsh-prompt-rewriter) | 344 | JavaScript | 2026-12-09 | 输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。 |
-| 11 | [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) | 433 | TypeScript | 2026-12-09 | DeepSeek Harness (DSH) backup & restore pl… |
-| 12 | [dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 659 | JavaScript | 2026-12-09 | DSH Skills Manager — 在 DeepSeek Harness 中统… |
-| 13 | [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 341 | JavaScript | 2026-12-09 | Import conversation history from 25+ AI co… |
-| 14 | [dsh-drawai](https://github.com/fourzkw/dsh-drawai) | 1k | JavaScript | 2026-12-09 | DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具 |
-| 15 | [dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) | 360 | JavaScript | 2026-12-09 | DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一… |
-| 16 | [dsh-download-server](https://github.com/Jestions-dev/dsh-download-server) | 473 | JavaScript | 2026-12-09 | DLS — DSH Download Server: a global, sessi… |
-| 17 | [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) | 638 | JavaScript | 2026-12-09 | Scene-aware storyboard for DeepSeek Harnes… |
-| 18 | [dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) | 468 | TypeScript | 2026-12-09 | 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能… |
-| 19 | [dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) | 667 | TypeScript | 2026-12-09 | The most comprehensive DeepSeek Harness pl… |
-| 20 | [anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | 717 | TypeScript | 2026-12-09 | AnySearch web search provider and advanced… |
+| 2 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5.5k | TypeScript | 2026-12-10 | 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/G… |
+| 3 | [dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 1.9k | JavaScript | 2026-12-10 | 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更… |
+| 4 | [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) | 580 | TypeScript | 2026-12-10 | 让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Des… |
+| 5 | [dsh-plugin-subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) | 668 | TypeScript | 2026-12-10 | Use ChatGPT (Codex), Claude, and Grok (X P… |
+| 6 | [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 868 | JavaScript | 2026-12-10 | AI-HUB for DeepSeek Harness: iOS/Android c… |
+| 7 | [dsh-remote](https://github.com/flymysql/dsh-remote) | 417 | JavaScript | 2026-12-09 | SSH remote workspaces for DeepSeek Harness… |
+| 8 | [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) | 302 | JavaScript | 2026-12-09 | 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计… |
+| 9 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 1.2k | TypeScript | 2026-12-09 | Composable, view-based context for DeepSee… |
+| 10 | [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 815 | TypeScript | 2026-12-09 | Claude Code Desktop theme for DeepSeek Har… |
+| 11 | [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 316 | TypeScript | 2026-12-09 | Google Antigravity (agy CLI) models for De… |
+| 12 | [dsh-prompt-rewriter](https://github.com/huaguoxingkong/dsh-prompt-rewriter) | 344 | JavaScript | 2026-12-09 | 输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。 |
+| 13 | [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) | 433 | TypeScript | 2026-12-09 | DeepSeek Harness (DSH) backup & restore pl… |
+| 14 | [dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 659 | JavaScript | 2026-12-09 | DSH Skills Manager — 在 DeepSeek Harness 中统… |
+| 15 | [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 341 | JavaScript | 2026-12-09 | Import conversation history from 25+ AI co… |
+| 16 | [dsh-drawai](https://github.com/fourzkw/dsh-drawai) | 1k | JavaScript | 2026-12-09 | DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具 |
+| 17 | [dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) | 360 | JavaScript | 2026-12-09 | DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一… |
+| 18 | [dsh-download-server](https://github.com/Jestions-dev/dsh-download-server) | 473 | JavaScript | 2026-12-09 | DLS — DSH Download Server: a global, sessi… |
+| 19 | [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) | 638 | JavaScript | 2026-12-09 | Scene-aware storyboard for DeepSeek Harnes… |
+| 20 | [dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) | 468 | TypeScript | 2026-12-09 | 🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能… |
 
-更新时间：2026-12-09
+更新时间：2026-12-10
 <!-- HOT-PLUGINS:END -->
 
 ## 同步与部署
