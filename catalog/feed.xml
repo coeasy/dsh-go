@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:01:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:19:56 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-10T14:47:12Z</guid>
-      <pubDate>Thu, 10 Dec 2026 14:47:12 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-11T06:01:49Z</guid>
+      <pubDate>Fri, 11 Dec 2026 06:01:49 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-11T06:00:13Z</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:13 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-11T09:18:34Z</guid>
+      <pubDate>Fri, 11 Dec 2026 09:18:34 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,8 +51,8 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-11T05:34:05Z</guid>
-      <pubDate>Fri, 11 Dec 2026 05:34:05 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-11T06:14:16Z</guid>
+      <pubDate>Fri, 11 Dec 2026 06:14:16 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month,</description>
     </item>
     <item>
@@ -65,22 +65,22 @@
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-10T16:00:49Z</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:49 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-11T08:53:54Z</guid>
+      <pubDate>Fri, 11 Dec 2026 08:53:54 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;icon.svg&quot; alt=&quot;Our Free Model — DeepSeek Harness 免费模型插件&quot; width=&quot;120&quot; dsh our free model 简体中文 English &lt;img alt=&quot;许可证&q</description>
     </item>
     <item>
       <title>🆕 last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">mvanhorn/last30days-skill@2026-12-11T03:49:06Z</guid>
-      <pubDate>Fri, 11 Dec 2026 03:49:06 GMT</pubDate>
+      <guid isPermaLink="false">mvanhorn/last30days-skill@2026-12-11T06:36:00Z</guid>
+      <pubDate>Fri, 11 Dec 2026 06:36:00 GMT</pubDate>
       <description>/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia &lt;p align=&quot;center&quot; &lt;img src=&quot;media/pr a</description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-11T00:03:04Z</guid>
-      <pubDate>Fri, 11 Dec 2026 00:03:04 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-11T08:44:50Z</guid>
+      <pubDate>Fri, 11 Dec 2026 08:44:50 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -93,15 +93,15 @@
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-11T05:59:28Z</guid>
-      <pubDate>Fri, 11 Dec 2026 05:59:28 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-11T09:12:23Z</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:23 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
     </item>
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-11T05:58:06Z</guid>
-      <pubDate>Fri, 11 Dec 2026 05:58:06 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-11T09:15:42Z</guid>
+      <pubDate>Fri, 11 Dec 2026 09:15:42 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -114,15 +114,15 @@
     <item>
       <title>🆕 WeKnora</title>
       <link>https://github.com/Tencent/WeKnora</link>
-      <guid isPermaLink="false">Tencent/WeKnora@2026-12-10T08:55:29Z</guid>
-      <pubDate>Thu, 10 Dec 2026 08:55:29 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WeKnora@2026-12-11T09:13:10Z</guid>
+      <pubDate>Fri, 11 Dec 2026 09:13:10 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://weknora.weixin.qq.com&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./docs/images/readme/hero en dark</description>
     </item>
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/anywhere-labs/dsh-desktop</link>
-      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-11T05:20:04Z</guid>
-      <pubDate>Fri, 11 Dec 2026 05:20:04 GMT</pubDate>
+      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-11T06:28:32Z</guid>
+      <pubDate>Fri, 11 Dec 2026 06:28:32 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://dshdesktop.cn&quot; &lt;img src=&quot;assets/desktop hero zh.png&quot; alt=&quot;DSH Desktop：基于 DeepSeek Harness 构建的开源桌面客户端&quot; width=&quot;10</description>
     </item>
     <item>
@@ -156,8 +156,8 @@
     <item>
       <title>🆕 AiToEarn</title>
       <link>https://github.com/yikart/AiToEarn</link>
-      <guid isPermaLink="false">yikart/AiToEarn@2026-12-09T08:27:38Z</guid>
-      <pubDate>Wed, 09 Dec 2026 08:27:38 GMT</pubDate>
+      <guid isPermaLink="false">yikart/AiToEarn@2026-12-11T07:52:40Z</guid>
+      <pubDate>Fri, 11 Dec 2026 07:52:40 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://docs.aitoearn.ai/zh/home&quot; &lt;img src=&quot;presentation/aitoearn logo.png&quot; alt=&quot;AiToEarn&quot; width=&quot;360&quot; &lt;/a OP</description>
     </item>
     <item>
@@ -191,8 +191,8 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-11T05:38:03Z</guid>
-      <pubDate>Fri, 11 Dec 2026 05:38:03 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-11T09:17:35Z</guid>
+      <pubDate>Fri, 11 Dec 2026 09:17:35 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
