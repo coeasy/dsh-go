@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:03:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:11:24 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-12T09:48:23Z</guid>
-      <pubDate>Sat, 12 Dec 2026 09:48:23 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-12T15:03:49Z</guid>
+      <pubDate>Sat, 12 Dec 2026 15:03:49 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -21,7 +21,7 @@
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;https://cdn.jsdelivr.net/gh/hxlog/dsh mcp tools@main/docs/logo.png&quot; width=&quot;72&quot; height=&quot;72&quot; alt=&quot;dsh mcp tools&quot; / &lt</description>
     </item>
     <item>
-      <title>🆕 认知引擎 Cognition Engine</title>
+      <title>🔄 认知引擎 Cognition Engine</title>
       <link>https://github.com/1720198650/dsh-cognition-engine</link>
       <guid isPermaLink="false">1720198650/dsh-cognition-engine@2026-12-05T17:30:30Z</guid>
       <pubDate>Sat, 05 Dec 2026 17:30:30 GMT</pubDate>
@@ -51,22 +51,22 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-12T01:14:28Z</guid>
-      <pubDate>Sat, 12 Dec 2026 01:14:28 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-12T18:04:35Z</guid>
+      <pubDate>Sat, 12 Dec 2026 18:04:35 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month,</description>
     </item>
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-12T14:56:52Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:56:52 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-12T20:11:02Z</guid>
+      <pubDate>Sat, 12 Dec 2026 20:11:02 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-12T13:47:17Z</guid>
-      <pubDate>Sat, 12 Dec 2026 13:47:17 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-12T19:04:45Z</guid>
+      <pubDate>Sat, 12 Dec 2026 19:04:45 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;icon.svg&quot; alt=&quot;Our Free Model — DeepSeek Harness 免费模型插件&quot; width=&quot;120&quot; dsh our free model 简体中文 English &lt;img alt=&quot;许可证&q</description>
     </item>
     <item>
@@ -79,15 +79,15 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-12T13:21:32Z</guid>
-      <pubDate>Sat, 12 Dec 2026 13:21:32 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-12T21:15:18Z</guid>
+      <pubDate>Sat, 12 Dec 2026 21:15:18 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-12T14:56:04Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:56:04 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-12T22:09:27Z</guid>
+      <pubDate>Sat, 12 Dec 2026 22:09:27 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b 简体中文&lt;/b · &lt;a href=&quot;README.en.md&quot; English&lt;/a &lt;/p &lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-12T14:54:07Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:54:07 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-12T16:45:58Z</guid>
+      <pubDate>Sat, 12 Dec 2026 16:45:58 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -121,8 +121,8 @@
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/anywhere-labs/dsh-desktop</link>
-      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-12T14:43:59Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:43:59 GMT</pubDate>
+      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-12T18:22:34Z</guid>
+      <pubDate>Sat, 12 Dec 2026 18:22:34 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://dshdesktop.cn&quot; &lt;img src=&quot;assets/desktop hero zh.png&quot; alt=&quot;DSH Desktop：基于 DeepSeek Harness 构建的开源桌面客户端&quot; width=&quot;10</description>
     </item>
     <item>
@@ -149,8 +149,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-12T11:48:25Z</guid>
-      <pubDate>Sat, 12 Dec 2026 11:48:25 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-12T20:51:16Z</guid>
+      <pubDate>Sat, 12 Dec 2026 20:51:16 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory: persistent memory for AI coding agents&quot; width=&quot;720&quot; / &lt;/p &lt;p align=&quot;center&quo</description>
     </item>
     <item>
@@ -184,15 +184,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-11T22:49:32Z</guid>
-      <pubDate>Fri, 11 Dec 2026 22:49:32 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-12T19:46:13Z</guid>
+      <pubDate>Sat, 12 Dec 2026 19:46:13 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-12T14:57:18Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:57:18 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-12T21:53:57Z</guid>
+      <pubDate>Sat, 12 Dec 2026 21:53:57 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -212,9 +212,9 @@
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-12T14:49:20Z</guid>
-      <pubDate>Sat, 12 Dec 2026 14:49:20 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的自托管控件（俗称「破甲」插件）· 73 条宿主补丁 · 25 层状态自检 · 左侧栏整页设置 当前版本 1.7.31 · 适配 DSH Desktop 0.2.2 rc.3 （0.2.2 rc.1 / 0.2.</description>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-12T18:15:53Z</guid>
+      <pubDate>Sat, 12 Dec 2026 18:15:53 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的自托管控件（俗称「破甲」插件）· 73 条宿主补丁 · 25 层状态自检 · 左侧栏整页设置 当前版本 1.7.32 · 适配 DSH Desktop 0.2.2 rc.3 （0.2.2 rc.1 / 0.2.</description>
     </item>
   </channel>
 </rss>
