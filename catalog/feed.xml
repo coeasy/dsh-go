@@ -5,7 +5,7 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:41:55 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-14T14:20:56Z</guid>
-      <pubDate>Mon, 14 Dec 2026 14:20:56 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-15T01:26:47Z</guid>
+      <pubDate>Tue, 15 Dec 2026 01:26:47 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,15 +51,15 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-14T07:24:16Z</guid>
-      <pubDate>Mon, 14 Dec 2026 07:24:16 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-15T01:14:41Z</guid>
+      <pubDate>Tue, 15 Dec 2026 01:14:41 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 ✨ Celebrating 100K GitHub stars with OpenDesign Go — Go credits are doubled: $8 for your first month,</description>
     </item>
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-14T13:57:55Z</guid>
-      <pubDate>Mon, 14 Dec 2026 13:57:55 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-15T00:11:07Z</guid>
+      <pubDate>Tue, 15 Dec 2026 00:11:07 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
@@ -79,8 +79,8 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-14T12:07:15Z</guid>
-      <pubDate>Mon, 14 Dec 2026 12:07:15 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-15T00:19:45Z</guid>
+      <pubDate>Tue, 15 Dec 2026 00:19:45 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -191,8 +191,8 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-14T14:25:21Z</guid>
-      <pubDate>Mon, 14 Dec 2026 14:25:21 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-15T01:18:03Z</guid>
+      <pubDate>Tue, 15 Dec 2026 01:18:03 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -205,16 +205,16 @@
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2026-12-14T12:56:14Z</guid>
-      <pubDate>Mon, 14 Dec 2026 12:56:14 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2026-12-15T00:44:35Z</guid>
+      <pubDate>Tue, 15 Dec 2026 00:44:35 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-13T00:24:27Z</guid>
-      <pubDate>Sun, 13 Dec 2026 00:24:27 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的自托管控件（俗称「破甲」插件）· 73 条宿主补丁 · 25 层状态自检 · 左侧栏整页设置 当前版本 1.7.33 · 适配 DSH Desktop 0.2.2 rc.3 （0.2.2 rc.1 / 0.2.</description>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-15T01:19:53Z</guid>
+      <pubDate>Tue, 15 Dec 2026 01:19:53 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的自托管控件（俗称「破甲」插件）· 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.7.33 · 适配 DSH Desktop 0.3.0 rc.1 · 0.3.0 rc.2 适配范围（1.</description>
     </item>
   </channel>
 </rss>
