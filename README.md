@@ -157,23 +157,23 @@ Marketplace 是人类发现平面，不拥有安装权限。当前站点支持 E
 | 1 | [modlens](https://github.com/liustack/modlens) | 5.2k | TypeScript | 2026-12-08 | The first vision plugin for DeepSeek Harne… |
 | 2 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5.5k | TypeScript | 2026-12-19 | 真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，… |
 | 3 | [dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 2k | JavaScript | 2026-12-19 | 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更… |
-| 4 | [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3.7k | Rust | 2026-12-19 | DSH Tauri 桌面版 \| Better DSH desktop, zero … |
-| 5 | [dsh-rewind](https://github.com/SiriLee/dsh-rewind) | 356 | TypeScript | 2026-12-19 | DSH 插件：便捷无感的同窗口内对话回退，从不新建分支；自带轻量工作区备份，可一并还… |
-| 6 | [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 813 | TypeScript | 2026-12-19 | Give DeepSeek Harness a real office enviro… |
-| 7 | [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 346 | TypeScript | 2026-12-19 | Google Antigravity (agy CLI) models for De… |
-| 8 | [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 1k | JavaScript | 2026-12-19 | AI-HUB for DeepSeek Harness: iOS/Android c… |
-| 9 | [dsh-opencode-go](https://github.com/Duskriver/dsh-opencode-go) | 467 | TypeScript | 2026-12-19 | opencode-go订阅用户最佳DSH插件 |
-| 10 | [dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | 1.2k | JavaScript | 2026-12-19 | DeepSeek Harness的Windows电脑操控插件 / Windows c… |
-| 11 | [dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub) | 613 | TypeScript | 2026-12-19 | DSH Plugin 插件市场 - DeepSeek Harness Plugin … |
-| 12 | [dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) | 1.7k | JavaScript | 2026-12-19 | DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深… |
-| 13 | [dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle) | 373 | JavaScript | 2026-12-19 | 基于 DeepSeek Harness（DSH）的插件组合包。每个插件在独立子目录里… |
-| 14 | [dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 687 | JavaScript | 2026-12-19 | DSH Skills Manager — 在 DeepSeek Harness 中统… |
-| 15 | [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1.5k | Python | 2026-12-19 | DSH Plugin Radar — open-source ecosystem r… |
-| 16 | [deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) | 1k | JavaScript | 2026-12-19 | Open-source AI desktop workspace built on … |
-| 17 | [dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) | 360 | TypeScript | 2026-12-18 | 浏览、搜索、安装并管理 DSH 皮肤 |
-| 18 | [dsh-desktop](https://github.com/vibeinging/dsh-desktop) | 428 | JavaScript | 2026-12-18 | DeepSeek Harness Desktop App: a local AI d… |
-| 19 | [dsh-ios](https://github.com/ZSeven-W/dsh-ios) | 497 | TypeScript | 2026-12-18 | DeepSeek Harness (DSH) plugin: a live iOS … |
-| 20 | [dsh-android](https://github.com/ZSeven-W/dsh-android) | 385 | TypeScript | 2026-12-18 | DeepSeek Harness plugin for Android — buil… |
+| 4 | [dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | 866 | TypeScript | 2026-12-19 | 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音… |
+| 5 | [dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) | 316 | TypeScript | 2026-12-19 | DSH Agency Agents — 为 DeepSeek Harness 提供 … |
+| 6 | [dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) | 744 | TypeScript | 2026-12-19 | 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十四… |
+| 7 | [dsh-opencode-go](https://github.com/Duskriver/dsh-opencode-go) | 469 | TypeScript | 2026-12-19 | opencode-go订阅用户最佳DSH插件 |
+| 8 | [dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 813 | TypeScript | 2026-12-19 | Give DeepSeek Harness a real office enviro… |
+| 9 | [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) | 360 | JavaScript | 2026-12-19 | 降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计… |
+| 10 | [dsh-rewind](https://github.com/SiriLee/dsh-rewind) | 358 | TypeScript | 2026-12-19 | DSH 插件：便捷无感的同窗口内对话回退，从不新建分支；自带轻量工作区备份，可一并还… |
+| 11 | [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 1k | JavaScript | 2026-12-19 | AI-HUB for DeepSeek Harness: iOS/Android c… |
+| 12 | [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 889 | TypeScript | 2026-12-19 | Claude Code Desktop theme for DeepSeek Har… |
+| 13 | [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) | 453 | TypeScript | 2026-12-19 | DeepSeek Harness (DSH) backup & restore pl… |
+| 14 | [dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) | 614 | TypeScript | 2026-12-19 | The most comprehensive DeepSeek Harness pl… |
+| 15 | [dsh-prompt-rewriter](https://github.com/huaguoxingkong/dsh-prompt-rewriter) | 365 | JavaScript | 2026-12-19 | 输入框旁一键提示词增强：把半成品草稿原地改成可执行的提示词，只改不发送。 |
+| 16 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1.2k | TypeScript | 2026-12-19 | GenUI for DeepSeek Harness: interactive UI… |
+| 17 | [dsh-plugin-index](https://github.com/polang233/dsh-plugin-index) | 445 | JavaScript | 2026-12-19 | Open Plugin Market — Community plugin inde… |
+| 18 | [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio) | 354 | JavaScript | 2026-12-19 | DeepSeek Harness AI 设计工作台｜一句话出三版，点选编辑，逐像素比… |
+| 19 | [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3.7k | Rust | 2026-12-19 | DSH Tauri 桌面版 \| Better DSH desktop, zero … |
+| 20 | [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | 347 | TypeScript | 2026-12-19 | Google Antigravity (agy CLI) models for De… |
 
 更新时间：2026-12-19
 <!-- HOT-PLUGINS:END -->
