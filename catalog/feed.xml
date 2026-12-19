@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:07:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:14:23 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-19T05:33:58Z</guid>
-      <pubDate>Sat, 19 Dec 2026 05:33:58 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-19T12:07:26Z</guid>
+      <pubDate>Sat, 19 Dec 2026 12:07:26 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-19T12:04:26Z</guid>
-      <pubDate>Sat, 19 Dec 2026 12:04:26 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-19T17:10:22Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:10:22 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -58,15 +58,15 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-19T11:37:19Z</guid>
-      <pubDate>Sat, 19 Dec 2026 11:37:19 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-19T17:05:12Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:05:12 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-19T12:04:52Z</guid>
-      <pubDate>Sat, 19 Dec 2026 12:04:52 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-19T16:56:10Z</guid>
+      <pubDate>Sat, 19 Dec 2026 16:56:10 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;icon.svg&quot; alt=&quot;Our Free Model&quot; width=&quot;120&quot; Our Free Model (OFM) 用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。 下载桌面版 · 启动独立服务 · 安装 DSH 插</description>
     </item>
     <item>
@@ -79,15 +79,15 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-18T12:11:37Z</guid>
-      <pubDate>Fri, 18 Dec 2026 12:11:37 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-19T12:03:52Z</guid>
+      <pubDate>Sat, 19 Dec 2026 12:03:52 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-19T00:58:30Z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:58:30 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-19T17:08:16Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:08:16 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-19T10:31:25Z</guid>
-      <pubDate>Sat, 19 Dec 2026 10:31:25 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-19T14:53:09Z</guid>
+      <pubDate>Sat, 19 Dec 2026 14:53:09 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -149,8 +149,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-19T00:08:59Z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:08:59 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-19T17:04:07Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:04:07 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -184,15 +184,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-18T23:11:43Z</guid>
-      <pubDate>Fri, 18 Dec 2026 23:11:43 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-19T16:36:30Z</guid>
+      <pubDate>Sat, 19 Dec 2026 16:36:30 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-19T12:01:14Z</guid>
-      <pubDate>Sat, 19 Dec 2026 12:01:14 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-19T16:56:19Z</guid>
+      <pubDate>Sat, 19 Dec 2026 16:56:19 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -205,8 +205,8 @@
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2026-12-19T08:37:55Z</guid>
-      <pubDate>Sat, 19 Dec 2026 08:37:55 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2026-12-19T13:16:13Z</guid>
+      <pubDate>Sat, 19 Dec 2026 13:16:13 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
     <item>
