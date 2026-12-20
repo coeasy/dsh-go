@@ -1,25 +1,15 @@
 {
   "last_sync": {
-    "at": "2026-12-20T12:16:28.793Z",
+    "at": "2026-12-20T17:27:54.523Z",
     "mode": "incremental",
-    "duration_ms": 53959,
-    "scanned": 1308,
+    "duration_ms": 79649,
+    "scanned": 1313,
     "included": 1000,
-    "skipped": 54,
+    "skipped": 62,
     "data_changed": true,
     "errors": []
   },
   "history": [
-    {
-      "at": "2026-12-13T13:44:05.434Z",
-      "mode": "full",
-      "duration_ms": 557649,
-      "scanned": 8137,
-      "included": 4878,
-      "skipped": 1240,
-      "data_changed": true,
-      "errors": []
-    },
     {
       "at": "2026-12-13T21:35:25.764Z",
       "mode": "incremental",
@@ -307,6 +297,16 @@
       "scanned": 1308,
       "included": 1000,
       "skipped": 54,
+      "data_changed": true,
+      "errors": []
+    },
+    {
+      "at": "2026-12-20T17:27:54.523Z",
+      "mode": "incremental",
+      "duration_ms": 79649,
+      "scanned": 1313,
+      "included": 1000,
+      "skipped": 62,
       "data_changed": true,
       "errors": []
     }
