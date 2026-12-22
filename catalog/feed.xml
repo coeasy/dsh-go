@@ -5,7 +5,7 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:12:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:49:37 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-21T21:10:11Z</guid>
-      <pubDate>Mon, 21 Dec 2026 21:10:11 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-22T00:45:59Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:45:59 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -79,8 +79,8 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-21T21:04:32Z</guid>
-      <pubDate>Mon, 21 Dec 2026 21:04:32 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-22T00:16:03Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:16:03 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -191,8 +191,8 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-21T17:02:02Z</guid>
-      <pubDate>Mon, 21 Dec 2026 17:02:02 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-22T00:43:50Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:43:50 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -212,8 +212,8 @@
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2026-12-21T04:51:30Z</guid>
-      <pubDate>Mon, 21 Dec 2026 04:51:30 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2026-12-22T00:34:38Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:34:38 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
   </channel>
