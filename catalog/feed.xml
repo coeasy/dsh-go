@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:31:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:21:44 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-22T14:02:56Z</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:56 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-22T19:31:48Z</guid>
+      <pubDate>Tue, 22 Dec 2026 19:31:48 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-22T19:26:18Z</guid>
-      <pubDate>Tue, 22 Dec 2026 19:26:18 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-22T23:17:59Z</guid>
+      <pubDate>Tue, 22 Dec 2026 23:17:59 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -149,8 +149,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-22T19:28:39Z</guid>
-      <pubDate>Tue, 22 Dec 2026 19:28:39 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-22T21:56:23Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:56:23 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -184,15 +184,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-22T17:05:19Z</guid>
-      <pubDate>Tue, 22 Dec 2026 17:05:19 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-22T22:50:47Z</guid>
+      <pubDate>Tue, 22 Dec 2026 22:50:47 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-22T16:57:53Z</guid>
-      <pubDate>Tue, 22 Dec 2026 16:57:53 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-22T21:14:27Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:14:27 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
