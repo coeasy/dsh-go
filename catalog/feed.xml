@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:17:28 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-23T13:51:02Z</guid>
-      <pubDate>Wed, 23 Dec 2026 13:51:02 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-23T19:12:55Z</guid>
+      <pubDate>Wed, 23 Dec 2026 19:12:55 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-23T19:10:14Z</guid>
-      <pubDate>Wed, 23 Dec 2026 19:10:14 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-23T23:15:12Z</guid>
+      <pubDate>Wed, 23 Dec 2026 23:15:12 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -79,8 +79,8 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-23T14:59:31Z</guid>
-      <pubDate>Wed, 23 Dec 2026 14:59:31 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-23T21:01:45Z</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:45 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -121,8 +121,8 @@
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/anywhere-labs/dsh-desktop</link>
-      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-21T18:48:56Z</guid>
-      <pubDate>Mon, 21 Dec 2026 18:48:56 GMT</pubDate>
+      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-23T20:53:59Z</guid>
+      <pubDate>Wed, 23 Dec 2026 20:53:59 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://dshdesktop.cn&quot; &lt;img src=&quot;assets/desktop hero zh.png&quot; alt=&quot;DSH Desktop：基于 DeepSeek Harness 构建的开源桌面客户端&quot; width=&quot;10</description>
     </item>
     <item>
@@ -184,15 +184,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-23T16:50:37Z</guid>
-      <pubDate>Wed, 23 Dec 2026 16:50:37 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-23T22:55:00Z</guid>
+      <pubDate>Wed, 23 Dec 2026 22:55:00 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-23T18:49:03Z</guid>
-      <pubDate>Wed, 23 Dec 2026 18:49:03 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-23T23:14:43Z</guid>
+      <pubDate>Wed, 23 Dec 2026 23:14:43 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -203,18 +203,18 @@
       <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.8.23 · 适配 DSH Desktop 0.3.0 rc.5 · 0.3.0 rc.1 / rc.2 / </description>
     </item>
     <item>
-      <title>🆕 dsh-desktop</title>
-      <link>https://github.com/dataelement/dsh-desktop</link>
-      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-23T12:36:36Z</guid>
-      <pubDate>Wed, 23 Dec 2026 12:36:36 GMT</pubDate>
-      <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;docs/images/readme logo black rounded.svg&quot; width=&quot;64&quot; alt=&quot;DSH Desktop Logo&quot; valign=&quot;middle&quot; / DSH Desktop &lt;/h1 </description>
-    </item>
-    <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
       <guid isPermaLink="false">nexu-io/openmotion@2026-12-23T15:55:09Z</guid>
       <pubDate>Wed, 23 Dec 2026 15:55:09 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
+    </item>
+    <item>
+      <title>🆕 dsh-desktop</title>
+      <link>https://github.com/dataelement/dsh-desktop</link>
+      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-23T12:36:36Z</guid>
+      <pubDate>Wed, 23 Dec 2026 12:36:36 GMT</pubDate>
+      <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;docs/images/readme logo black rounded.svg&quot; width=&quot;64&quot; alt=&quot;DSH Desktop Logo&quot; valign=&quot;middle&quot; / DSH Desktop &lt;/h1 </description>
     </item>
   </channel>
 </rss>
