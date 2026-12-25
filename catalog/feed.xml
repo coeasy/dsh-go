@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:07:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:30:05 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-24T18:59:59Z</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:59 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-24T23:07:56Z</guid>
+      <pubDate>Thu, 24 Dec 2026 23:07:56 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-24T23:06:11Z</guid>
-      <pubDate>Thu, 24 Dec 2026 23:06:11 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-25T06:20:09Z</guid>
+      <pubDate>Fri, 25 Dec 2026 06:20:09 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,15 +51,15 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-24T17:07:53Z</guid>
-      <pubDate>Thu, 24 Dec 2026 17:07:53 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-25T03:05:38Z</guid>
+      <pubDate>Fri, 25 Dec 2026 03:05:38 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-24T19:06:20Z</guid>
-      <pubDate>Thu, 24 Dec 2026 19:06:20 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-25T06:13:19Z</guid>
+      <pubDate>Fri, 25 Dec 2026 06:13:19 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Try OpenDesign Cloud directly in your browser. Build websites, pro</description>
     </item>
     <item>
@@ -72,15 +72,15 @@
     <item>
       <title>🆕 last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">mvanhorn/last30days-skill@2026-12-19T06:38:11Z</guid>
-      <pubDate>Sat, 19 Dec 2026 06:38:11 GMT</pubDate>
+      <guid isPermaLink="false">mvanhorn/last30days-skill@2026-12-24T06:27:57Z</guid>
+      <pubDate>Thu, 24 Dec 2026 06:27:57 GMT</pubDate>
       <description>/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia 한국어 &lt;p align=&quot;center&quot; &lt;img src=&quot;media/</description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-24T21:35:14Z</guid>
-      <pubDate>Thu, 24 Dec 2026 21:35:14 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-25T04:09:07Z</guid>
+      <pubDate>Fri, 25 Dec 2026 04:09:07 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-24T16:02:31Z</guid>
-      <pubDate>Thu, 24 Dec 2026 16:02:31 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-25T06:06:13Z</guid>
+      <pubDate>Fri, 25 Dec 2026 06:06:13 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -114,8 +114,8 @@
     <item>
       <title>🆕 WeKnora</title>
       <link>https://github.com/Tencent/WeKnora</link>
-      <guid isPermaLink="false">Tencent/WeKnora@2026-12-23T09:26:27Z</guid>
-      <pubDate>Wed, 23 Dec 2026 09:26:27 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WeKnora@2026-12-25T04:26:38Z</guid>
+      <pubDate>Fri, 25 Dec 2026 04:26:38 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://weknora.weixin.qq.com&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./docs/images/readme/hero en dark</description>
     </item>
     <item>
@@ -128,9 +128,9 @@
     <item>
       <title>🆕 next-ai-draw-io</title>
       <link>https://github.com/DayuanJiang/next-ai-draw-io</link>
-      <guid isPermaLink="false">DayuanJiang/next-ai-draw-io@2026-12-24T00:58:25Z</guid>
-      <pubDate>Thu, 24 Dec 2026 00:58:25 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; Next AI Draw.io Draw and edit draw.io diagrams by chatting with an AI. English 中文 日本語 Live Demo · Docs · Gallery · Desktop App · MCP Server &lt;/div https://github.com</description>
+      <guid isPermaLink="false">DayuanJiang/next-ai-draw-io@2026-12-25T02:57:45Z</guid>
+      <pubDate>Fri, 25 Dec 2026 02:57:45 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; Next AI Draw.io Draw and edit draw.io diagrams by chatting with an AI. English 中文 日本語 العربية Live Demo · Docs · Gallery · Desktop App · MCP Server &lt;/div https://gi</description>
     </item>
     <item>
       <title>🆕 awesome-gpt-image-2</title>
@@ -142,8 +142,8 @@
     <item>
       <title>🆕 huashu-design</title>
       <link>https://github.com/alchaincyf/huashu-design</link>
-      <guid isPermaLink="false">alchaincyf/huashu-design@2026-12-23T11:16:05Z</guid>
-      <pubDate>Wed, 23 Dec 2026 11:16:05 GMT</pubDate>
+      <guid isPermaLink="false">alchaincyf/huashu-design@2026-12-25T02:53:19Z</guid>
+      <pubDate>Fri, 25 Dec 2026 02:53:19 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; 🌐 &lt;b 中文&lt;/b · &lt;a href=&quot;README.en.md&quot; &lt;b English README →&lt;/b &lt;/a &lt;/p &lt;div align=&quot;center&quot; Huashu Design 「打字。回车。一份能交付的设计。」 &quot;</description>
     </item>
     <item>
@@ -191,8 +191,8 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-24T20:31:45Z</guid>
-      <pubDate>Thu, 24 Dec 2026 20:31:45 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-25T05:28:51Z</guid>
+      <pubDate>Fri, 25 Dec 2026 05:28:51 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
@@ -205,15 +205,15 @@
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2026-12-24T08:28:37Z</guid>
-      <pubDate>Thu, 24 Dec 2026 08:28:37 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2026-12-25T00:35:27Z</guid>
+      <pubDate>Fri, 25 Dec 2026 00:35:27 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/dataelement/dsh-desktop</link>
-      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-24T15:13:42Z</guid>
-      <pubDate>Thu, 24 Dec 2026 15:13:42 GMT</pubDate>
+      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-25T06:21:01Z</guid>
+      <pubDate>Fri, 25 Dec 2026 06:21:01 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;docs/images/readme logo black rounded.svg&quot; width=&quot;64&quot; alt=&quot;DSH Desktop Logo&quot; valign=&quot;middle&quot; / DSH Desktop &lt;/h1 </description>
     </item>
   </channel>
