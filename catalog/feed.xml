@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:52:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:05:55 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-25T13:48:26Z</guid>
-      <pubDate>Fri, 25 Dec 2026 13:48:26 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-25T18:53:16Z</guid>
+      <pubDate>Fri, 25 Dec 2026 18:53:16 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-25T18:49:49Z</guid>
-      <pubDate>Fri, 25 Dec 2026 18:49:49 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-25T23:04:10Z</guid>
+      <pubDate>Fri, 25 Dec 2026 23:04:10 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -79,8 +79,8 @@
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-25T16:06:12Z</guid>
-      <pubDate>Fri, 25 Dec 2026 16:06:12 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-25T21:02:50Z</guid>
+      <pubDate>Fri, 25 Dec 2026 21:02:50 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -149,8 +149,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-25T16:04:43Z</guid>
-      <pubDate>Fri, 25 Dec 2026 16:04:43 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-25T20:02:17Z</guid>
+      <pubDate>Fri, 25 Dec 2026 20:02:17 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -184,15 +184,15 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-25T16:42:00Z</guid>
-      <pubDate>Fri, 25 Dec 2026 16:42:00 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-25T22:52:56Z</guid>
+      <pubDate>Fri, 25 Dec 2026 22:52:56 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-25T15:15:38Z</guid>
-      <pubDate>Fri, 25 Dec 2026 15:15:38 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-25T22:36:45Z</guid>
+      <pubDate>Fri, 25 Dec 2026 22:36:45 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
