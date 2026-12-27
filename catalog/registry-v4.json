@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-27T13:18:05.936Z",
-  "revision": "6b7d5a4fedd833173f546763238039be5b666a677d1da3be1d9635dd7342eee6",
+  "generated_at": "2026-12-27T18:10:42.469Z",
+  "revision": "33da2eba407b92c7523890e591013f2bee57d089c003ed5677b5d807369c50c2",
   "packages": [
     {
       "type": "mcp",
@@ -26,7 +26,7 @@
         "verified": true,
         "stars": 34,
         "rank": 1,
-        "updated_at": "2026-12-27T06:06:05Z",
+        "updated_at": "2026-12-27T13:18:37Z",
         "repo_url": "https://github.com/coeasy/dsh-go",
         "manifest_file": "dsh-package.json",
         "language": "JavaScript",
@@ -185,10 +185,10 @@
     "source": "dsh-go-sync-v4",
     "package_count": 2,
     "release_count": 2,
-    "discovery_count": 37805,
+    "discovery_count": 37807,
     "explicit_source_count": 1,
-    "candidate_count": 37806,
-    "quarantined_count": 37423,
-    "rejected_count": 381
+    "candidate_count": 37808,
+    "quarantined_count": 37424,
+    "rejected_count": 382
   }
 }

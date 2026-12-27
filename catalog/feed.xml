@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:18:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:10:41 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-27T06:06:05Z</guid>
-      <pubDate>Sun, 27 Dec 2026 06:06:05 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-27T13:18:37Z</guid>
+      <pubDate>Sun, 27 Dec 2026 13:18:37 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-27T13:16:25Z</guid>
-      <pubDate>Sun, 27 Dec 2026 13:16:25 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-27T18:05:17Z</guid>
+      <pubDate>Sun, 27 Dec 2026 18:05:17 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,15 +51,15 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-27T12:59:31Z</guid>
-      <pubDate>Sun, 27 Dec 2026 12:59:31 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-27T16:48:14Z</guid>
+      <pubDate>Sun, 27 Dec 2026 16:48:14 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-27T05:29:08Z</guid>
-      <pubDate>Sun, 27 Dec 2026 05:29:08 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-27T18:04:16Z</guid>
+      <pubDate>Sun, 27 Dec 2026 18:04:16 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Try OpenDesign Cloud directly in your browser. Build websites, pro</description>
     </item>
     <item>
@@ -79,8 +79,8 @@
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-27T08:23:36Z</guid>
-      <pubDate>Sun, 27 Dec 2026 08:23:36 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-27T16:51:08Z</guid>
+      <pubDate>Sun, 27 Dec 2026 16:51:08 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
@@ -93,15 +93,15 @@
     <item>
       <title>🆕 reactive-resume</title>
       <link>https://github.com/reactive-resume/reactive-resume</link>
-      <guid isPermaLink="false">reactive-resume/reactive-resume@2026-12-27T11:07:26Z</guid>
-      <pubDate>Sun, 27 Dec 2026 11:07:26 GMT</pubDate>
+      <guid isPermaLink="false">reactive-resume/reactive-resume@2026-12-27T16:49:30Z</guid>
+      <pubDate>Sun, 27 Dec 2026 16:49:30 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://rxresu.me&quot; &lt;img src=&quot;apps/web/public/opengraph/banner.jpg&quot; alt=&quot;Reactive Resume&quot; / &lt;/a &lt;h1 Reactive Resume&l</description>
     </item>
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-27T02:54:52Z</guid>
-      <pubDate>Sun, 27 Dec 2026 02:54:52 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-27T16:48:09Z</guid>
+      <pubDate>Sun, 27 Dec 2026 16:48:09 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -114,8 +114,8 @@
     <item>
       <title>🆕 WeKnora</title>
       <link>https://github.com/Tencent/WeKnora</link>
-      <guid isPermaLink="false">Tencent/WeKnora@2026-12-27T04:51:04Z</guid>
-      <pubDate>Sun, 27 Dec 2026 04:51:04 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WeKnora@2026-12-27T14:35:15Z</guid>
+      <pubDate>Sun, 27 Dec 2026 14:35:15 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://weknora.weixin.qq.com&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./docs/images/readme/hero en dark</description>
     </item>
     <item>
@@ -156,8 +156,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-27T12:52:09Z</guid>
-      <pubDate>Sun, 27 Dec 2026 12:52:09 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-27T17:59:03Z</guid>
+      <pubDate>Sun, 27 Dec 2026 17:59:03 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -184,22 +184,22 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-26T22:52:41Z</guid>
-      <pubDate>Sat, 26 Dec 2026 22:52:41 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-27T16:46:46Z</guid>
+      <pubDate>Sun, 27 Dec 2026 16:46:46 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-27T13:02:36Z</guid>
-      <pubDate>Sun, 27 Dec 2026 13:02:36 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-27T17:49:36Z</guid>
+      <pubDate>Sun, 27 Dec 2026 17:49:36 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-27T13:04:49Z</guid>
-      <pubDate>Sun, 27 Dec 2026 13:04:49 GMT</pubDate>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-27T15:22:43Z</guid>
+      <pubDate>Sun, 27 Dec 2026 15:22:43 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.3 · 适配 DSH Desktop 0.4.0 rc.1 ，兼容 0.4.0 alpha.1 / 0.3</description>
     </item>
     <item>
