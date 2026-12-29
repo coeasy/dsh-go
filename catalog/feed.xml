@@ -5,20 +5,20 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:03:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:11:47 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-29T07:29:04Z</guid>
-      <pubDate>Tue, 29 Dec 2026 07:29:04 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-29T15:04:10Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:04:10 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
       <title>🆕 认知引擎 Cognition Engine</title>
       <link>https://github.com/1720198650/dsh-cognition-engine</link>
-      <guid isPermaLink="false">1720198650/dsh-cognition-engine@2026-12-28T17:50:34Z</guid>
-      <pubDate>Mon, 28 Dec 2026 17:50:34 GMT</pubDate>
-      <description>dsh cognition engine 本项目由 AI 编写，人只提需求。 代码、测试、文档、调研、发版脚本，全部由 DeepSeek V4.1 Flash（1017） 在「许愿式编程」模式下逐轮生成、 自测、修复并交付； S0–S15 受限 RRSI 升级 （自演化闭环、升级页、学习候选页修复）由 DeepSeek V4.1 Flash（1214） 完成。 人做的事只有一件—— 提出想法，以及</description>
+      <guid isPermaLink="false">1720198650/dsh-cognition-engine@2026-12-29T15:25:18Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:25:18 GMT</pubDate>
+      <description>dsh cognition engine 本项目由 AI 编写，人只提需求。代码、测试、文档、调研和发版脚本的主体由 DeepSeek V4.1 Flash（1017）逐轮生成、自测和修复；S0–S15 受限 RRSI 升级（自演化闭环、升级页、学习候选页修复）由 DeepSeek V4.1 Flash（1214）完成。人负责提出想法、核对结果，以及在报告不实的时候当场指出。 dsh cognit</description>
     </item>
     <item>
       <title>🆕 dsh-mcp-tools</title>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-29T14:59:44Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:59:44 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-29T20:08:30Z</guid>
+      <pubDate>Tue, 29 Dec 2026 20:08:30 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,22 +51,22 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-29T14:53:25Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:53:25 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-29T18:11:03Z</guid>
+      <pubDate>Tue, 29 Dec 2026 18:11:03 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-29T14:57:05Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:57:05 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-29T20:06:44Z</guid>
+      <pubDate>Tue, 29 Dec 2026 20:06:44 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Try OpenDesign Cloud directly in your browser. Build websites, pro</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-29T11:09:25Z</guid>
-      <pubDate>Tue, 29 Dec 2026 11:09:25 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-29T15:31:24Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:31:24 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a name=&quot;ofm station&quot; &lt;/a &lt;a href=&quot;https://look back lysj.github.io/dsh our free model/&quot; title=&quot;点击画面，进入海上列车互动版&quot; &lt;picture &lt;</description>
     </item>
     <item>
@@ -79,15 +79,15 @@
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-29T14:20:47Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:20:47 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-29T19:32:20Z</guid>
+      <pubDate>Tue, 29 Dec 2026 19:32:20 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-29T12:05:10Z</guid>
-      <pubDate>Tue, 29 Dec 2026 12:05:10 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-29T17:32:21Z</guid>
+      <pubDate>Tue, 29 Dec 2026 17:32:21 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -156,8 +156,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-29T14:02:26Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:02:26 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-29T20:07:12Z</guid>
+      <pubDate>Tue, 29 Dec 2026 20:07:12 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -184,23 +184,23 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-28T22:53:34Z</guid>
-      <pubDate>Mon, 28 Dec 2026 22:53:34 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-29T20:00:39Z</guid>
+      <pubDate>Tue, 29 Dec 2026 20:00:39 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-29T14:55:32Z</guid>
-      <pubDate>Tue, 29 Dec 2026 14:55:32 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-29T19:18:24Z</guid>
+      <pubDate>Tue, 29 Dec 2026 19:18:24 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-29T15:00:05Z</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:05 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.7 · 适配 DSH Desktop 0.4.0 rc.1 ，兼容 0.4.0 alpha.1 / 0.3</description>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-29T15:57:37Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:57:37 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.8 · 适配 DSH Desktop 0.4.0 rc.1 ，兼容 0.4.0 alpha.1 / 0.3</description>
     </item>
     <item>
       <title>🆕 openmotion</title>
