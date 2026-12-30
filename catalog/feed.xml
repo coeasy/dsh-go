@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:53:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:20:35 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-29T23:50:24Z</guid>
-      <pubDate>Tue, 29 Dec 2026 23:50:24 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-30T06:54:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 06:54:08 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -37,8 +37,8 @@
     <item>
       <title>🆕 rea</title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">morluto/rea@2026-12-30T06:44:54Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:44:54 GMT</pubDate>
+      <guid isPermaLink="false">morluto/rea@2026-12-30T14:17:47Z</guid>
+      <pubDate>Wed, 30 Dec 2026 14:17:47 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;img src=&quot;docs/assets/rea logo.png&quot; alt=&quot;REA: Reverse Engineer Anything logo&quot; width=&quot;200&quot; REA: Reverse Engineer Anything See a feature</description>
     </item>
     <item>
@@ -51,22 +51,22 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-30T05:53:48Z</guid>
-      <pubDate>Wed, 30 Dec 2026 05:53:48 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2026-12-30T08:52:13Z</guid>
+      <pubDate>Wed, 30 Dec 2026 08:52:13 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-30T06:38:51Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:38:51 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2026-12-30T14:17:57Z</guid>
+      <pubDate>Wed, 30 Dec 2026 14:17:57 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Try OpenDesign Cloud directly in your browser. Build websites, pro</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-30T04:39:59Z</guid>
-      <pubDate>Wed, 30 Dec 2026 04:39:59 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-12-30T10:34:43Z</guid>
+      <pubDate>Wed, 30 Dec 2026 10:34:43 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a name=&quot;ofm station&quot; &lt;/a &lt;a href=&quot;https://look back lysj.github.io/dsh our free model/&quot; title=&quot;点击画面，进入海上列车互动版&quot; &lt;picture &lt;</description>
     </item>
     <item>
@@ -79,15 +79,15 @@
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-30T00:34:23Z</guid>
-      <pubDate>Wed, 30 Dec 2026 00:34:23 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-30T13:42:40Z</guid>
+      <pubDate>Wed, 30 Dec 2026 13:42:40 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-30T04:02:55Z</guid>
-      <pubDate>Wed, 30 Dec 2026 04:02:55 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2026-12-30T12:03:42Z</guid>
+      <pubDate>Wed, 30 Dec 2026 12:03:42 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-30T06:30:53Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:30:53 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2026-12-30T13:13:53Z</guid>
+      <pubDate>Wed, 30 Dec 2026 13:13:53 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -114,15 +114,15 @@
     <item>
       <title>🆕 WeKnora</title>
       <link>https://github.com/Tencent/WeKnora</link>
-      <guid isPermaLink="false">Tencent/WeKnora@2026-12-30T05:17:13Z</guid>
-      <pubDate>Wed, 30 Dec 2026 05:17:13 GMT</pubDate>
+      <guid isPermaLink="false">Tencent/WeKnora@2026-12-30T06:56:16Z</guid>
+      <pubDate>Wed, 30 Dec 2026 06:56:16 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://weknora.weixin.qq.com&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;./docs/images/readme/hero en dark</description>
     </item>
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/anywhere-labs/dsh-desktop</link>
-      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-30T03:10:59Z</guid>
-      <pubDate>Wed, 30 Dec 2026 03:10:59 GMT</pubDate>
+      <guid isPermaLink="false">anywhere-labs/dsh-desktop@2026-12-30T12:56:57Z</guid>
+      <pubDate>Wed, 30 Dec 2026 12:56:57 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://dshdesktop.cn&quot; &lt;img src=&quot;assets/desktop hero zh.png&quot; alt=&quot;DSH Desktop：基于 DeepSeek Harness 构建的开源桌面客户端&quot; width=&quot;10</description>
     </item>
     <item>
@@ -149,15 +149,15 @@
     <item>
       <title>🆕 AiToEarn</title>
       <link>https://github.com/yikart/AiToEarn</link>
-      <guid isPermaLink="false">yikart/AiToEarn@2026-12-21T04:34:09Z</guid>
-      <pubDate>Mon, 21 Dec 2026 04:34:09 GMT</pubDate>
+      <guid isPermaLink="false">yikart/AiToEarn@2026-12-30T09:00:24Z</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:24 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;h1 &lt;a href=&quot;https://aitoearn.ai&quot; &lt;img src=&quot;project/aitoearn web/public/logo.png&quot; width=&quot;40&quot; height=&quot;40&quot; align=&quot;a</description>
     </item>
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-30T04:46:29Z</guid>
-      <pubDate>Wed, 30 Dec 2026 04:46:29 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2026-12-30T13:50:56Z</guid>
+      <pubDate>Wed, 30 Dec 2026 13:50:56 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -170,8 +170,8 @@
     <item>
       <title>🆕 PicGo</title>
       <link>https://github.com/Molunerfinn/PicGo</link>
-      <guid isPermaLink="false">Molunerfinn/PicGo@2026-12-26T13:33:08Z</guid>
-      <pubDate>Sat, 26 Dec 2026 13:33:08 GMT</pubDate>
+      <guid isPermaLink="false">Molunerfinn/PicGo@2026-12-30T07:17:38Z</guid>
+      <pubDate>Wed, 30 Dec 2026 07:17:38 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;h3 Special thanks to&lt;/h3 &lt;table &lt;tr &lt;td align=&quot;center&quot; valign=&quot;middle&quot; width=&quot;50%&quot; &lt;a href=&quot;https://modelflare.de</description>
     </item>
     <item>
@@ -191,16 +191,16 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-30T06:43:36Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:43:36 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2026-12-30T14:16:07Z</guid>
+      <pubDate>Wed, 30 Dec 2026 14:16:07 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-30T06:40:19Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:40:19 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.10 · 适配 DSH Desktop 0.4.0 rc.2 ，兼容 0.4.1 alpha.1 / 0.</description>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-30T12:11:21Z</guid>
+      <pubDate>Wed, 30 Dec 2026 12:11:21 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.11 · 适配 DSH Desktop 0.4.0 rc.2 ，兼容 0.4.1 alpha.1 / 0.</description>
     </item>
     <item>
       <title>🆕 openmotion</title>
@@ -212,8 +212,8 @@
     <item>
       <title>🆕 dsh-desktop</title>
       <link>https://github.com/dataelement/dsh-desktop</link>
-      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-30T05:33:04Z</guid>
-      <pubDate>Wed, 30 Dec 2026 05:33:04 GMT</pubDate>
+      <guid isPermaLink="false">dataelement/dsh-desktop@2026-12-30T13:57:43Z</guid>
+      <pubDate>Wed, 30 Dec 2026 13:57:43 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;img src=&quot;docs/images/readme logo black rounded.svg&quot; width=&quot;64&quot; alt=&quot;DSH Desktop Logo&quot; valign=&quot;middle&quot; / DSH Desktop &lt;/h1 </description>
     </item>
   </channel>
