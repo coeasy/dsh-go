@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-31T06:51:35.171Z",
-  "revision": "62f27d51b7b2f6b5aeb846836e8b1ffed0f10e514ecdda1773571b5409941098",
+  "generated_at": "2026-12-31T14:33:30.887Z",
+  "revision": "c0a1145184504cdbbb9226240b04d1d7e270a9a40f1274740972d2f37a87221f",
   "packages": [
     {
       "type": "mcp",
@@ -24,9 +24,9 @@
         "name": "DSH Go Marketplace",
         "description": "Read-only DSH package and ecosystem discovery through the canonical API V2 MCP endpoint.",
         "verified": true,
-        "stars": 36,
+        "stars": 35,
         "rank": 1,
-        "updated_at": "2026-12-30T23:50:04Z",
+        "updated_at": "2026-12-31T06:52:02Z",
         "repo_url": "https://github.com/coeasy/dsh-go",
         "manifest_file": "dsh-package.json",
         "language": "JavaScript",
@@ -185,10 +185,10 @@
     "source": "dsh-go-sync-v4",
     "package_count": 2,
     "release_count": 2,
-    "discovery_count": 38768,
+    "discovery_count": 38825,
     "explicit_source_count": 1,
-    "candidate_count": 38769,
-    "quarantined_count": 38365,
-    "rejected_count": 402
+    "candidate_count": 38826,
+    "quarantined_count": 38421,
+    "rejected_count": 403
   }
 }
