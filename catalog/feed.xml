@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:45:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:19:34 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2026-12-31T20:03:06Z</guid>
-      <pubDate>Thu, 31 Dec 2026 20:03:06 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2026-12-31T23:46:25Z</guid>
+      <pubDate>Thu, 31 Dec 2026 23:46:25 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -51,15 +51,15 @@
     <item>
       <title>🆕 archify</title>
       <link>https://github.com/tt-a1i/archify</link>
-      <guid isPermaLink="false">tt-a1i/archify@2026-12-31T15:53:02Z</guid>
-      <pubDate>Thu, 31 Dec 2026 15:53:02 GMT</pubDate>
+      <guid isPermaLink="false">tt-a1i/archify@2027-01-01T02:04:17Z</guid>
+      <pubDate>Fri, 01 Jan 2027 02:04:17 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;docs/assets/archify lockup dark.svg&quot; / &lt;img src=&quot;docs/assets/archify lock</description>
     </item>
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2026-12-31T18:04:48Z</guid>
-      <pubDate>Thu, 31 Dec 2026 18:04:48 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2027-01-01T06:12:04Z</guid>
+      <pubDate>Fri, 01 Jan 2027 06:12:04 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Launch OpenDesign Cloud Studio directly in your browser. Build pla</description>
     </item>
     <item>
@@ -72,22 +72,22 @@
     <item>
       <title>🆕 last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">mvanhorn/last30days-skill@2026-12-31T06:29:41Z</guid>
-      <pubDate>Thu, 31 Dec 2026 06:29:41 GMT</pubDate>
+      <guid isPermaLink="false">mvanhorn/last30days-skill@2027-01-01T06:29:00Z</guid>
+      <pubDate>Fri, 01 Jan 2027 06:29:00 GMT</pubDate>
       <description>/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 繁體中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia 한국어 &lt;p align=&quot;center&quot; &lt;img src=&quot;m</description>
     </item>
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-31T17:01:22Z</guid>
-      <pubDate>Thu, 31 Dec 2026 17:01:22 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2027-01-01T06:54:37Z</guid>
+      <pubDate>Fri, 01 Jan 2027 06:54:37 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2026-12-31T21:02:56Z</guid>
-      <pubDate>Thu, 31 Dec 2026 21:02:56 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2027-01-01T04:01:25Z</guid>
+      <pubDate>Fri, 01 Jan 2027 04:01:25 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -100,8 +100,8 @@
     <item>
       <title>🆕 OpenViking</title>
       <link>https://github.com/volcengine/OpenViking</link>
-      <guid isPermaLink="false">volcengine/OpenViking@2026-12-31T15:52:56Z</guid>
-      <pubDate>Thu, 31 Dec 2026 15:52:56 GMT</pubDate>
+      <guid isPermaLink="false">volcengine/OpenViking@2027-01-01T06:30:45Z</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:45 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a href=&quot;https://openviking.ai/&quot; target=&quot; blank&quot; &lt;picture &lt;source media=&quot;(prefers color scheme: dark)&quot; srcset=&quot;https://raw.</description>
     </item>
     <item>
@@ -128,8 +128,8 @@
     <item>
       <title>🆕 next-ai-draw-io</title>
       <link>https://github.com/DayuanJiang/next-ai-draw-io</link>
-      <guid isPermaLink="false">DayuanJiang/next-ai-draw-io@2026-12-31T07:10:40Z</guid>
-      <pubDate>Thu, 31 Dec 2026 07:10:40 GMT</pubDate>
+      <guid isPermaLink="false">DayuanJiang/next-ai-draw-io@2027-01-01T06:37:48Z</guid>
+      <pubDate>Fri, 01 Jan 2027 06:37:48 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; Next AI Draw.io Draw and edit draw.io diagrams by chatting with an AI. English 中文 日本語 العربية Live Demo · Docs · Gallery · Desktop App · MCP Server &lt;/div https://gi</description>
     </item>
     <item>
@@ -184,29 +184,29 @@
     <item>
       <title>🆕 awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2026-12-31T22:53:48Z</guid>
-      <pubDate>Thu, 31 Dec 2026 22:53:48 GMT</pubDate>
+      <guid isPermaLink="false">awesome-dsh-plugin/awesome-dsh-plugin@2027-01-01T01:57:47Z</guid>
+      <pubDate>Fri, 01 Jan 2027 01:57:47 GMT</pubDate>
       <description>Awesome DeepSeek Harness (DSH) Plugin English 中文 A curated list of plugins for DeepSeek Harness ( dsh ). DeepSeek Harness is DeepSeek&apos;s open source agent harness — a runnable coding agent (Web an</description>
     </item>
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2026-12-31T22:17:00Z</guid>
-      <pubDate>Thu, 31 Dec 2026 22:17:00 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2027-01-01T05:59:30Z</guid>
+      <pubDate>Fri, 01 Jan 2027 05:59:30 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2026-12-31T11:28:00Z</guid>
-      <pubDate>Thu, 31 Dec 2026 11:28:00 GMT</pubDate>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2027-01-01T07:10:25Z</guid>
+      <pubDate>Fri, 01 Jan 2027 07:10:25 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.12 · 适配 DSH Desktop 0.4.0 rc.2 ，兼容 0.4.1 alpha.1 / 0.</description>
     </item>
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2026-12-31T04:39:22Z</guid>
-      <pubDate>Thu, 31 Dec 2026 04:39:22 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2027-01-01T00:38:56Z</guid>
+      <pubDate>Fri, 01 Jan 2027 00:38:56 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
     <item>
