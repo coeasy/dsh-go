@@ -5,12 +5,12 @@
     <link>https://dsh-go.pages.dev</link>
     <description>DeepSeek Harness 插件市场 - 新增与更新插件</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:54:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:50:05 GMT</lastBuildDate>
     <item>
       <title>🆕 DSH Go Marketplace</title>
       <link>https://github.com/coeasy/dsh-go</link>
-      <guid isPermaLink="false">coeasy/dsh-go@2027-01-01T20:07:32Z</guid>
-      <pubDate>Fri, 01 Jan 2027 20:07:32 GMT</pubDate>
+      <guid isPermaLink="false">coeasy/dsh-go@2027-01-01T23:54:41Z</guid>
+      <pubDate>Fri, 01 Jan 2027 23:54:41 GMT</pubDate>
       <description>DSH Go DSH Go 是面向 DeepSeek Harness 生态的 原生包管理器 + Registry/Distribution 基础设施 + Marketplace 。当前架构以 Package Protocol V2、Manifest V2、Registry V4、Resolver V2、Runtime State V4、API V2 为唯一权威，不保留旧接口兼容层。 API 权威入</description>
     </item>
     <item>
@@ -58,36 +58,36 @@
     <item>
       <title>🆕 open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
-      <guid isPermaLink="false">nexu-io/open-design@2027-01-01T23:13:34Z</guid>
-      <pubDate>Fri, 01 Jan 2027 23:13:34 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/open-design@2027-01-02T06:26:26Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:26:26 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; OpenDesign: The 1st Collaborative AI Design Agent Workspace&lt;/h1 [!TIP] ☁️ Prefer zero local setup? Launch OpenDesign Cloud Studio directly in your browser. Build pla</description>
     </item>
     <item>
       <title>🆕 dsh-our-free-model</title>
       <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2027-01-01T10:36:36Z</guid>
-      <pubDate>Fri, 01 Jan 2027 10:36:36 GMT</pubDate>
+      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2027-01-02T04:35:55Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:35:55 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;a name=&quot;ofm station&quot; &lt;/a &lt;a href=&quot;https://look back lysj.github.io/dsh our free model/&quot; title=&quot;点击画面，进入海上列车互动版&quot; &lt;picture &lt;</description>
     </item>
     <item>
       <title>🆕 last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">mvanhorn/last30days-skill@2027-01-01T06:29:00Z</guid>
-      <pubDate>Fri, 01 Jan 2027 06:29:00 GMT</pubDate>
+      <guid isPermaLink="false">mvanhorn/last30days-skill@2027-01-02T06:25:40Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:25:40 GMT</pubDate>
       <description>/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 繁體中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia 한국어 &lt;p align=&quot;center&quot; &lt;img src=&quot;m</description>
     </item>
     <item>
       <title>🆕 dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2027-01-01T22:29:21Z</guid>
-      <pubDate>Fri, 01 Jan 2027 22:29:21 GMT</pubDate>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2027-01-02T06:39:45Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:39:45 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;b English&lt;/b · &lt;a href=&quot;README.zh.md&quot; 简体中文&lt;/a · &lt;a href=&quot;README.ja.md&quot; 日本語&lt;/a · &lt;a href=&quot;README.ru.md&quot; Русский&lt;/a </description>
     </item>
     <item>
       <title>🆕 Mole</title>
       <link>https://github.com/tw93/Mole</link>
-      <guid isPermaLink="false">tw93/Mole@2027-01-01T21:03:14Z</guid>
-      <pubDate>Fri, 01 Jan 2027 21:03:14 GMT</pubDate>
+      <guid isPermaLink="false">tw93/Mole@2027-01-02T06:26:13Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:26:13 GMT</pubDate>
       <description>&lt;p align=&quot;right&quot; &lt;b macOS&lt;/b · &lt;a href=&quot;https://github.com/tw93/Mole/tree/windows readme&quot; Windows&lt;/a · &lt;a href=&quot;https://github.com/tw93/Mole/tree/linux readm</description>
     </item>
     <item>
@@ -156,8 +156,8 @@
     <item>
       <title>🆕 agentmemory</title>
       <link>https://github.com/rohitg00/agentmemory</link>
-      <guid isPermaLink="false">rohitg00/agentmemory@2027-01-01T23:23:29Z</guid>
-      <pubDate>Fri, 01 Jan 2027 23:23:29 GMT</pubDate>
+      <guid isPermaLink="false">rohitg00/agentmemory@2027-01-02T01:21:54Z</guid>
+      <pubDate>Sat, 02 Jan 2027 01:21:54 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;a href=&quot;https://www.agent memory.dev/&quot; &lt;img src=&quot;assets/banner.png&quot; alt=&quot;agentmemory&quot; width=&quot;100%&quot; / &lt;/a &lt;/p &lt;p a</description>
     </item>
     <item>
@@ -170,8 +170,8 @@
     <item>
       <title>🆕 PicGo</title>
       <link>https://github.com/Molunerfinn/PicGo</link>
-      <guid isPermaLink="false">Molunerfinn/PicGo@2026-12-30T07:17:38Z</guid>
-      <pubDate>Wed, 30 Dec 2026 07:17:38 GMT</pubDate>
+      <guid isPermaLink="false">Molunerfinn/PicGo@2027-01-02T06:26:28Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:26:28 GMT</pubDate>
       <description>&lt;div align=&quot;center&quot; &lt;h3 Special thanks to&lt;/h3 &lt;table &lt;tr &lt;td align=&quot;center&quot; valign=&quot;middle&quot; width=&quot;50%&quot; &lt;a href=&quot;https://modelflare.de</description>
     </item>
     <item>
@@ -191,22 +191,22 @@
     <item>
       <title>🆕 nocobase</title>
       <link>https://github.com/nocobase/nocobase</link>
-      <guid isPermaLink="false">nocobase/nocobase@2027-01-01T22:52:55Z</guid>
-      <pubDate>Fri, 01 Jan 2027 22:52:55 GMT</pubDate>
+      <guid isPermaLink="false">nocobase/nocobase@2027-01-02T06:33:18Z</guid>
+      <pubDate>Sat, 02 Jan 2027 06:33:18 GMT</pubDate>
       <description>&lt;h1 align=&quot;center&quot; &lt;picture &lt;img src=&quot;https://github.com/user attachments/assets/37038107 f934 47c7 872c 0f577f38bfc4&quot; width=&quot;340&quot; alt=&quot;NocoBase&quot; &lt;/</description>
     </item>
     <item>
       <title>🆕 dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2027-01-01T19:06:11Z</guid>
-      <pubDate>Fri, 01 Jan 2027 19:06:11 GMT</pubDate>
-      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.16 · 适配 DSH Desktop 0.4.0 rc.2 ，兼容 0.4.1 alpha.2 / 0.</description>
+      <guid isPermaLink="false">kingcharleslzy-ai/dsh-purge@2027-01-02T04:21:31Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:21:31 GMT</pubDate>
+      <description>&lt;div align=&quot;center&quot; dsh purge Community 让 AI 更专注地辅助你的学习与动手实验。 给 DeepSeek Harness 的本地提示词与配置管理插件 · 73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 当前版本 1.9.17 · 适配 DSH Desktop 0.4.0 rc.2 ，兼容 0.4.1 alpha.2 / 0.</description>
     </item>
     <item>
       <title>🆕 openmotion</title>
       <link>https://github.com/nexu-io/openmotion</link>
-      <guid isPermaLink="false">nexu-io/openmotion@2027-01-01T00:38:56Z</guid>
-      <pubDate>Fri, 01 Jan 2027 00:38:56 GMT</pubDate>
+      <guid isPermaLink="false">nexu-io/openmotion@2027-01-02T00:34:14Z</guid>
+      <pubDate>Sat, 02 Jan 2027 00:34:14 GMT</pubDate>
       <description>&lt;p align=&quot;center&quot; &lt;img src=&quot;docs/readme/openmotion logo.svg&quot; width=&quot;420&quot; alt=&quot;OpenMotion&quot; &lt;/p &lt;p align=&quot;center&quot; &lt;strong The open source</description>
     </item>
     <item>
